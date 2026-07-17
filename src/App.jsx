@@ -1,16 +1,12 @@
-import { useState } from 'react'
 import './App.css'
-import './components/Bouton'
-import Bouton from './components/Bouton'
+import Header from './components/Header'
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
     <>
-    <Bouton forme = "rectangle">Acheter</Bouton>
-    <Bouton forme = "rond">dfd</Bouton>
-    <Bouton forme = "ovale">Acheter</Bouton>
+    <Header></Header>
+    <script src="https://kit.fontawesome.com/dc215cca8a.js" crossorigin="anonymous"></script>
     </>
   )
 }
